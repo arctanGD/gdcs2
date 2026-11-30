@@ -12,5 +12,6 @@ seo:
   canonical: ""
   noindex: false
 ---
-\* Precision - The unit of precision is σ/s (50%@24h), which measures the minimum precision to complete a level in a reasonable amount of time assuming that all attempts at a timing follow a perfect, centered, and constant normal distribution **(which is not how actual difficulty works)**. \
+\* **Precision** - The unit of precision for a single timing is the **frame window,** the number of ticks on 240hz in which you can pass it. Lower frame windows mean tighter timings and thus more difficulty. The unit of precision for an entire level is **σ/s**, which is a calculation of minimum precision to be expected to complete a level in 24 hours. It uses a mathematical model which assumes that all attempts at a timing follow a perfect, centered, and constant normal distribution **(which is not how actual difficulty works)**. 
+
 * Click rate -
