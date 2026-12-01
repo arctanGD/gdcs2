@@ -56,7 +56,7 @@ Sorting algorithms are also used in many applications that deal with parsing thr
 
 Out of the 5 algorithms listed in this guide, this is the **easiest one conceptually and to implement**. It is commonly used for educational purposes due to its high learnability. Bubble sort can also be used for small datasets (1-20), as the performance increase from faster algorithms is negligible at these scales.
 
-Bubble Sort works by repeatedly looking from left to right in a non-ordered array and **swapping adjacent elements if they are in the wrong order**. The algorithm makes multiple passes through the array while ignoring sorted values so that at each pass the array gets closer to order.
+Bubble Sort works by repeatedly looking from left to right in a non-ordered array and **swapping adjacent elements if they are in the wrong order**. The algorithm makes multiple passes through the array while ignoring sorted values so that after each pass the array is more ordered.
 
 If the sort works in ascended order, the first full pass will place the largest number of the array to the furthest right so it does not have to be moved again. For each pass, the algorithm works on disorded subarrays that decrease in size until the entire array is fully ordered.
 
